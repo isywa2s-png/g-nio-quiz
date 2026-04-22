@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Gênio Quiz - Davi & Ana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="decoracao-fundo">
+        <span class="flor fl-1">🌸</span>
+        <span class="flor fl-2">🌹</span>
+        <span class="flor fl-3">🌸</span>
+        <span class="flor fl-4">🌹</span>
+    </div>
+
+    <div id="tela-inicial" class="tela active">
+        <header class="header-principal">
+            <h1 class="titulo-logo">Gênio Quiz</h1>
+            <p class="subtitulo-romantico">Edição Especial: Davi & Ana</p>
+        </header>
+        
+        <main class="menu-central">
+            <div class="container-imagem">
+                <img src="img/cerebro-2.png" alt="Cérebro Rosa" class="img-cerebro">
+            </div>
+            
+            <div class="coluna-botoes">
+                <button onclick="iniciarJogo()" class="btn-caixa-genio">começar</button>
+                <button onclick="mostrarInstrucoes()" class="btn-caixa-genio">instruções</button>
+                <button onclick="mostrarCreditos()" class="btn-caixa-genio">créditos</button>
+            </div>
+
+            <div class="container-imagem">
+                <img src="img/cerebro-2.png" alt="Cérebro Rosa" class="img-cerebro">
+            </div>
+        </main>
+
+        <footer class="rodape-autor">
+            <p>Todos direitos reservados © 1davizxx 2026</p>
+        </footer>
+    </div>
+
+    <div id="tela-jogo" class="tela">
+        <div class="topo-fase">
+            <div class="badge-fase-circulo">
+                <span id="numero-pergunta">1</span>
+            </div>
+            <h2 id="texto-pergunta" class="pergunta-display">Carregando pergunta...</h2>
+        </div>
+
+        <div id="alternativas" class="grid-alternativas-caixas">
+            </div>
+
+        <footer class="rodape-autor">
+            <p>Todos direitos reservados © 1davizxx 2026</p>
+        </footer>
+    </div>
+
+    <div id="tela-erro" class="tela">
+        <div class="feedback-erro">
+            <h1 class="texto-game-over">Você errou kkkkkkk</h1>
+            <button onclick="reiniciarJogo()" class="btn-caixa-genio">Tentar novamente</button>
+        </div>
+    </div>
+
+    <div id="tela-final" class="tela">
+        <div class="envelope-final-decorado">
+            <div class="topo-carta">
+                <span>❤❤❤</span>
+            </div>
+            <div class="texto-carta-rolagem">
+                <p>
+                    Parabéns meu amor, que você nunca se esqueça do meu amor por você. Um dos meus maiores sonhos de criança foi realizado, que é estar ao seu lado. Eu te prometi hoje outra coisa, sempre te fazer sorrir. Cuidar de você também sempre vai ser meu objetivo. Você não tem ideia do quão feliz eu sou ao teu lado, enquanto você pensa em presentes para me dar eu te digo: Escutar o seu "Eu te amo" é mais do que suficiente. A gente pensa sempre as mesmas coisas, fala as mesmas coisas, gosta das mesmas coisa... Isso não tem explicação! A gente foi feito um para o outro, e eu te digo com toda certa do MUNDO, Você é o AMOR da minha vida!! Minha alma gêmea, meu tudo, razão do meu viver, meu motivo de sorrir. Tudo é você! você é tudo o que eu quero e preciso. Então por favor, nunca deixe de lutar pela gente e me prometa que nunca vai esquecer essas coisas, porque não são apenas palavras... são promessas e verdades. Eu te amo para sempre meu amor!
+                </p>
+                <div class="assinatura-final-davi">
+                    <p>Para sempre seu,</p>
+                    <strong>Davi</strong>
+                </div>
+            </div>
+            <button onclick="voltarMenu()" class="btn-finalizar-quiz">Reiniciar</button>
+        </div>
+    </div>
+
+    <div id="tela-instrucoes" class="tela">
+        <div class="box-info-simples">
+            <h2>Instruções</h2>
+            <p>Responda as perguntas sobre nossa história.</p>
+            <p>Se errar uma, volta tudo!</p>
+            <button onclick="voltarMenu()" class="btn-caixa-genio">Entendi</button>
+        </div>
+    </div>
+
+    <div id="tela-creditos" class="tela">
+        <div class="box-info-simples">
+            <h2>Créditos</h2>
+            <p>Desenvolvido por Davi para Ana.</p>
+            <button onclick="voltarMenu()" class="btn-caixa-genio">Voltar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
